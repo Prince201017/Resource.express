@@ -1,0 +1,50 @@
+Installed Programming Languages
+================================
+
+1. Ruby
+   Version: 3.2.3
+   Command: ruby --version
+
+2. TypeScript
+   Version: 5.9.3
+   Command: tsc --version
+
+3. JavaScript
+   Version: v24.11.1 (Node.js)
+   Command: node --version
+
+4. Java
+   Version: OpenJDK 25.0.1 LTS
+   Command: java -version
+
+5. Go (Golang)
+   Version: 1.25.4
+   Command: go version
+
+6. C++
+   Version: g++ 13.3.0
+   Command: g++ --version
+
+7. C
+   Version: gcc 13.3.0
+   Command: gcc --version
+
+8. Lua
+   Version: 5.4.6
+   Command: lua -v
+
+9. HTML
+   Status: Available by default (markup language)
+
+10. CSS
+    Status: Available by default (stylesheet language)
+
+11. Django
+    Version: 6.0.1
+    Command: python -m django --version
+    Type: Python Web Framework
+
+12. Docker
+    Version: 28.5.1
+    Command: docker --version
+    Type: Container Orchestration Platform
